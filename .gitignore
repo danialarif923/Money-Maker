@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.*
+
+# Status and generated files
+outreach_status.csv
+leads_dashboard.html
+
+# VS Code
+.vscode/
